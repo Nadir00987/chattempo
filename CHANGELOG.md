@@ -4,4 +4,4 @@
 
 Turn a WhatsApp text export into a weekly activity chart without displaying names or messages.
 
-Initial browser release with local sample data, mobile and desktop layouts, automated checks and a [working demo](https://chattempo-nadir.nadyi-s-0679.chatgpt.site).
+Initial browser release with local sample data, mobile and desktop layouts, automated checks and a [working demo](https://nadir00987.github.io/chattempo/).

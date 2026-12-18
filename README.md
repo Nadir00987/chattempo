@@ -1,6 +1,6 @@
 # Chattempo
 
-[**Open the live demo**](https://chattempo-nadir.nadyi-s-0679.chatgpt.site) · [Mobile screenshot](docs/mobile.png) · [Sample text export](examples/sample.txt) · [MIT](LICENSE)
+[**Open the live demo**](https://nadir00987.github.io/chattempo/) · [Mobile screenshot](docs/mobile.png) · [Sample text export](examples/sample.txt) · [MIT](LICENSE)
 
 Which hours are busiest in your group chat? Explore a WhatsApp text export as a weekday-by-hour heatmap. The chart, PNG and CSV show counts without participant names or message text.
 
