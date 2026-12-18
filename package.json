@@ -1,0 +1,24 @@
+{
+  "name": "chattempo",
+  "description": "Turn a WhatsApp text export into a weekly activity chart without displaying names or messages.",
+  "version": "0.1.0",
+  "private": true,
+  "author": "Nadir Nawaz",
+  "license": "MIT",
+  "keywords": [
+    "whatsapp",
+    "analytics",
+    "heatmap",
+    "data-visualization",
+    "privacy"
+  ],
+  "main": "core.js",
+  "scripts": {
+    "test": "node --test",
+    "test:browser": "node scripts/browser.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "homepage": "https://chattempo-nadir.nadyi-s-0679.chatgpt.site"
+}
