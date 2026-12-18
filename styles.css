@@ -458,3 +458,12 @@ select {
     gap: 12px;
   }
 }
+
+footer a {
+  color: var(--strong);
+  text-underline-offset: 0.2em;
+}
+
+footer a:hover {
+  text-decoration-thickness: 2px;
+}
